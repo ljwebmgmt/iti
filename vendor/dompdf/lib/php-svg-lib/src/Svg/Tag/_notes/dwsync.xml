@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<dwsync>
+<file name="AbstractTag.php" server="erp.usawdistributing.com//" local="131911939845229237" remote="131849746200000000" Dst="1" />
+<file name="Anchor.php" server="erp.usawdistributing.com//" local="131911939847059841" remote="131849746200000000" Dst="1" />
+<file name="Circle.php" server="erp.usawdistributing.com//" local="131911939847392532" remote="131849746200000000" Dst="1" />
+<file name="ClipPath.php" server="erp.usawdistributing.com//" local="131911939847558951" remote="131849746200000000" Dst="1" />
+<file name="Group.php" server="erp.usawdistributing.com//" local="131911939849865537" remote="131849746200000000" Dst="1" />
+<file name="Ellipse.php" server="erp.usawdistributing.com//" local="131911939850135151" remote="131849746200000000" Dst="1" />
+<file name="Image.php" server="erp.usawdistributing.com//" local="131911939850304691" remote="131849746200000000" Dst="1" />
+<file name="Line.php" server="erp.usawdistributing.com//" local="131911939852199664" remote="131849746200000000" Dst="1" />
+<file name="LinearGradient.php" server="erp.usawdistributing.com//" local="131911939852957692" remote="131849746200000000" Dst="1" />
+<file name="Path.php" server="erp.usawdistributing.com//" local="131911939854321223" remote="131849746200000000" Dst="1" />
+<file name="Polygon.php" server="erp.usawdistributing.com//" local="131911939854909236" remote="131849746200000000" Dst="1" />
+<file name="Polyline.php" server="erp.usawdistributing.com//" local="131911939855178864" remote="131849746200000000" Dst="1" />
+<file name="RadialGradient.php" server="erp.usawdistributing.com//" local="131911939857226712" remote="131849746200000000" Dst="1" />
+<file name="Rect.php" server="erp.usawdistributing.com//" local="131911939857393108" remote="131849746200000000" Dst="1" />
+<file name="Shape.php" server="erp.usawdistributing.com//" local="131911939857559476" remote="131849746200000000" Dst="1" />
+<file name="Stop.php" server="erp.usawdistributing.com//" local="131911939860138225" remote="131849746200000000" Dst="1" />
+<file name="StyleTag.php" server="erp.usawdistributing.com//" local="131911939860397198" remote="131849746200000000" Dst="1" />
+<file name="Text.php" server="erp.usawdistributing.com//" local="131911939860656389" remote="131849746200000000" Dst="1" />
+<file name="UseTag.php" server="erp.usawdistributing.com//" local="131911939863112003" remote="131849746200000000" Dst="1" />
+<file name="AbstractTag.php" server="192.254.133.248" local="132040469723413450" remote="132044113200000000" Dst="2" />
+<file name="Anchor.php" server="192.254.133.248" local="132040469721915960" remote="132044113200000000" Dst="2" />
+<file name="Circle.php" server="192.254.133.248" local="132040469720249516" remote="132044113200000000" Dst="2" />
+<file name="ClipPath.php" server="192.254.133.248" local="132040469718246799" remote="132044113200000000" Dst="2" />
+<file name="Ellipse.php" server="192.254.133.248" local="132040469716918644" remote="132044113200000000" Dst="2" />
+<file name="Group.php" server="192.254.133.248" local="132040469715248108" remote="132044113200000000" Dst="2" />
+<file name="Image.php" server="192.254.133.248" local="132040469713579891" remote="132044113200000000" Dst="2" />
+<file name="Line.php" server="192.254.133.248" local="132040469712911939" remote="132044113200000000" Dst="2" />
+<file name="LinearGradient.php" server="192.254.133.248" local="132040469710582725" remote="132044113200000000" Dst="2" />
+<file name="Path.php" server="192.254.133.248" local="132040469710909493" remote="132044113200000000" Dst="2" />
+<file name="Polygon.php" server="192.254.133.248" local="132040469707078841" remote="132044113200000000" Dst="2" />
+<file name="RadialGradient.php" server="192.254.133.248" local="132040469704080374" remote="132044113200000000" Dst="2" />
+<file name="Rect.php" server="192.254.133.248" local="132040469704408967" remote="132044113200000000" Dst="2" />
+<file name="Polyline.php" server="192.254.133.248" local="132040469707413872" remote="132044113200000000" Dst="2" />
+<file name="StyleTag.php" server="192.254.133.248" local="132040469698746714" remote="132044113200000000" Dst="2" />
+<file name="Shape.php" server="192.254.133.248" local="132040469701733043" remote="132044113200000000" Dst="2" />
+<file name="Stop.php" server="192.254.133.248" local="132040469700912962" remote="132044113200000000" Dst="2" />
+<file name="UseTag.php" server="192.254.133.248" local="132040469696082409" remote="132044113200000000" Dst="2" />
+<file name="Text.php" server="192.254.133.248" local="132040469697748526" remote="132044113200000000" Dst="2" />
+</dwsync>

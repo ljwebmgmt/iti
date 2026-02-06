@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<dwsync>
+<file name="AbstractFrameDecorator.php" server="erp.usawdistributing.com//" local="131911939891335221" remote="131849746800000000" Dst="1" />
+<file name="Block.php" server="erp.usawdistributing.com//" local="131911939891674170" remote="131849746800000000" Dst="1" />
+<file name="Image.php" server="erp.usawdistributing.com//" local="131911939893947126" remote="131849746800000000" Dst="1" />
+<file name="Inline.php" server="erp.usawdistributing.com//" local="131911939894146296" remote="131849746800000000" Dst="1" />
+<file name="ListBullet.php" server="erp.usawdistributing.com//" local="131911939894305764" remote="131849746800000000" Dst="1" />
+<file name="ListBulletImage.php" server="erp.usawdistributing.com//" local="131911939896390079" remote="131849746800000000" Dst="1" />
+<file name="NullFrameDecorator.php" server="erp.usawdistributing.com//" local="131911939896579421" remote="131849746800000000" Dst="1" />
+<file name="Page.php" server="erp.usawdistributing.com//" local="131911939897696174" remote="131849746800000000" Dst="1" />
+<file name="Table.php" server="erp.usawdistributing.com//" local="131911939898627363" remote="131849746800000000" Dst="1" />
+<file name="TableCell.php" server="erp.usawdistributing.com//" local="131911939899226433" remote="131849746800000000" Dst="1" />
+<file name="TableRow.php" server="erp.usawdistributing.com//" local="131911939900895101" remote="131849746800000000" Dst="1" />
+<file name="TableRowGroup.php" server="erp.usawdistributing.com//" local="131911939901227952" remote="131849746800000000" Dst="1" />
+<file name="Text.php" server="erp.usawdistributing.com//" local="131911939901894203" remote="131849746800000000" Dst="1" />
+</dwsync>
