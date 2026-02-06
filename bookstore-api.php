@@ -1,6 +1,6 @@
 <?php
 
-$header = ['Content-Type: application/json','X-Shopify-Access-Token: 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'];
+$header = ['Content-Type: application/json','X-Shopify-Access-Token:'];
 $pageInfo = '';
 $params = ['fields' => 'id,title,product_type,status','limit' => 250];
 $fp = fopen('iti-bookstore-products.csv', 'w');
