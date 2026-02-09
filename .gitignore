@@ -3,3 +3,7 @@ assets/files/
 log/
 erp/
 _pos/
+app.yaml
+composer.json
+.gcloudignore
+composer.json.bak
