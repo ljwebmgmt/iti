@@ -789,4 +789,44 @@ class ControllerJobs extends BaseController {
 		}
 		echo json_encode(array('status' => 200,'success' => true,'error' => '','data' => $res));
 	}
+
+	public function anonymizeUser($userId) {
+		$this->app->response->headers->set('Content-Type', 'application/json;charset=UTF-8');
+		$res = array();
+		$code = 403;
+		try {
+			if($userId == '')
+				throw new Exception('User Identifier cannot be blank');
+			$token = trim(str_replace('Bearer', '', $this->request->headers()->get('Authorization')));
+			$oCustomer = ORM::for_table('customers')->where('api_key',$token)->where_not_null('customer_id')->find_one();
+			if(!$oCustomer)
+				throw new Exception('API key does not match with any panorama');
+			$oUser = ORM::for_table('customer_users')->where_raw('(user_id = ? OR email = ? OR external_customer_id = ?)',[$userId,$userId,$userId])->find_one();
+			if(!$oUser || $oUser->customer_id == 0)
+				throw new Exception('No matching User found');
+			if($oCustomer->id != $oUser->customer_id)
+				throw new Exception('Unable to authenticate the request due to an invalid bearer token');
+			$code = 500;
+			$ch = curl_init();
+			curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+			curl_setopt($ch, CURLOPT_URL,API_URL . 'users/' . $oUser->user_id);
+			curl_setopt($ch, CURLOPT_CUSTOMREQUEST, 'DELETE');
+			curl_setopt($ch, CURLOPT_HTTPHEADER, array('Content-Type: application/json','Authorization: Bearer ' . API_KEY));
+			$res = json_decode(curl_exec($ch),true);
+			curl_close($ch);
+			if(isset($res['errors']) && !empty($res['errors']))
+				throw new Exception($res['errors'][0]['message']);
+			$oUser->delete();
+		}
+		catch(Exception $ex) {
+			$response = array(
+				'status' => $code,
+				'success' => false,
+                'error' => $ex->getMessage(),
+                'data' => []
+            );
+			$this->app->halt($code,json_encode($response));
+		}
+		echo json_encode(array('status' => 200,'success' => true,'error' => '','data' => $res));
+	}
 }

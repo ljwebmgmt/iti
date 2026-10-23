@@ -92,6 +92,7 @@ $app->group('/api/v1',function() use ($app, $app_authenticate, $lpb_authenticate
 	$app->post('/transcript/profile','ControllerApi:learnerProfile');
 	$app->get('/users/list',$app_authenticate($app),'ControllerApi:usersList');
 	$app->get('/users/:id',$app_authenticate($app),'ControllerApi:userDetail');
+	$app->delete('/users/:id',$app_authenticate($app),'ControllerJobs:anonymizeUser');
 	$app->put('/users/:id/updateStatus',$app_authenticate($app),'ControllerApi:updateUserStatus');
 	$app->get('/validate/:token','ControllerApi:validateToken');
 	$app->post('/certify-user',$app_authenticate($app),'ControllerApi:certifyUser');
